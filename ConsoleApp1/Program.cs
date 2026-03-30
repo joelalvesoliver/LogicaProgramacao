@@ -4,3 +4,4 @@ Console.WriteLine("Adiconando projeto!");
 Console.WriteLine("Adiconando conflito 2!");
 Console.WriteLine("Adiconando projeto!");
 Console.WriteLine("gearndo conflito!");
+Console.WriteLine("gearndo conflito3!");
